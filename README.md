@@ -1,1 +1,0 @@
-# Happy Birthday, Pookie! 馃巶馃挅A birthday surprise website made with love.- `index.html`: the birthday slide show (swipe or use the arrows)- `countdown.html`: a live countdown to December 21stPure HTML, CSS and JavaScript. No build step, just open `index.html` in a browser.
